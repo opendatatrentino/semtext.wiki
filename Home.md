@@ -1,1 +1,5 @@
-Welcome to the semtext-model wiki!
+Welcome to the semtext wiki!
+
+#### UML diagram
+
+<img src="../img/semtext-uml.png"/>
