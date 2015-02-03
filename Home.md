@@ -23,7 +23,9 @@ SemText is a lightweight model for semantically annotated text. For [[Contributi
 
 ### Usage
 
+Crude examples usages can be found [in the tests](https://github.com/opendatatrentino/semtext-model/blob/master/src/test/java/eu/trentorise/opendata/semantics/nlp/test/model/SemTextTest.java
+)
 
 ```
-todo put examples
+todo put better examples
 ```
