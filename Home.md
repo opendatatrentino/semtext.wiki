@@ -12,7 +12,7 @@ ___________________________
 
 ### Introduction
 
-SemText is a lightweight model for semantically annotated text. For [[Contributing]], see relative page. 
+SemText is a lightweight model for semantically annotated text, designed for reliable exchange among applications rather than for efficiency. For [[Contributing]], see relative page. 
 
 ### UML diagram
 
