@@ -17,7 +17,7 @@ SemText is a lightweight model for semantically annotated text, designed for rel
 ### UML diagram
 
 <p align="center">
-<img alt="semtext uml diagram" src="https://github.com/opendatatrentino/semtext-model/wiki/img/semtext-uml.png">
+<img alt="semtext uml diagram" src="https://github.com/opendatatrentino/semtext-model/wiki/img/semtext-uml.svg">
 </p>
 
 
