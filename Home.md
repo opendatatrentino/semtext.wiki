@@ -4,6 +4,8 @@ Welcome to the SemText wiki!
 
 [UML diagram](Home#uml-diagram)
 
+[Meaning state machine](Home#meaning-state-machine)
+
 [Usage](Home#usage)
 
 
@@ -17,7 +19,13 @@ SemText is a lightweight model for semantically annotated text, designed for rel
 ### UML diagram
 
 <p align="center">
-<img alt="semtext uml diagram" src="https://github.com/opendatatrentino/semtext-model/wiki/img/semtext-uml.png">
+<img alt="semtext uml diagram" src="https://github.com/opendatatrentino/semtext/wiki/img/semtext-uml.png">
+</p>
+
+### Meaning state machine
+
+<p align="center">
+<img width="700px" alt="semtext meaning state machine" src="https://github.com/opendatatrentino/semtext/wiki/img/semtext-state-machine.png">
 </p>
 
 
